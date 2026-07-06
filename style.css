@@ -1,0 +1,41 @@
+body{
+    background-color:aqua;
+    height:100vh;
+    display:flex;
+    justify-content:Center;
+    align-items:Center;
+}
+#container{
+    background-color:#ccc;
+    padding:30px;
+    border-radius:10px;
+}
+#input-Area{
+    display:flex;
+    gap:10px;
+}
+input{
+    flex:1;
+    padding:10px;
+    border-radius:10px;
+}
+button{
+    background-color:gold;
+    cursor:pointer;
+    padding:10px 15px;
+    border-radius:10px;
+}
+ul{
+    list-style:none;
+}
+li{
+   display:flex;
+   justify-content:space-between;
+   align-items:center;
+   padding:10px;
+   border-bottom:1px solid #eee;
+}
+.done{
+    color:grey;
+    text-decoration: line-through;
+}
